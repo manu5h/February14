@@ -1,0 +1,41 @@
+/* Load font from assets */
+@font-face {
+  font-family: "MyAssetFont";
+  src: url("./assets/DancingScript-Regular.ttf") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+}
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-height: 100vh;
+}
+
+/* H1 with custom font */
+h1 {
+  font-family: "MyAssetFont", system-ui, sans-serif;
+  line-height: 1.1;
+  font-weight: 500;
+}
+
+button {
+  border-radius: 8px;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  background-color: #1a1a1a;
+  cursor: pointer;
+}
+
+button:hover {
+  border: 1px solid #646cff;
+}

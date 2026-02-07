@@ -1,0 +1,97 @@
+.mainDiv {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100vw;
+  height: 100vh;
+  background-image: url(/src/assets/pinkBg.png);
+  background-repeat: repeat;
+  font-family: "Comic Sans MS", cursive, sans-serif;
+  overflow: hidden;
+}
+
+.insideDiv {
+  position: relative;
+  border-radius: 30px;
+  width: 85vw;
+  max-width: 500px;
+  height: 70vh;
+  max-height: 700px;
+  background: linear-gradient(135deg, plum, pink);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  text-align: center;
+}
+
+.flowerImg {
+  width: 70%;
+  max-width: 250px;
+  margin-top: -10vh;
+  animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+}
+
+.buttonArea {
+  margin-top: 30px;
+  width: 100%;
+  height: 250px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+
+.buttonWrapper {
+  width: 160px;
+  height: 70px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.buttonArea button {
+  width: 160px;
+  height: 70px;
+  font-size: 24px;
+  border-radius: 20px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0 6px 10px rgba(0,0,0,0.2);
+}
+
+.yesBtn {
+  background: linear-gradient(135deg, #ff69b4, #ff1493);
+  color: white;
+}
+
+.yesBtn:hover {
+  transform: scale(1.1) rotate(-3deg);
+  box-shadow: 0 10px 20px rgba(255,105,180,0.5);
+}
+
+.noBtn {
+  background: linear-gradient(135deg, #808080, #a9a9a9);
+  color: white;
+  transition: left 0.3s ease-out, top 0.3s ease-out, transform 0.2s;
+  z-index: 10;
+}
+
+@media screen and (max-width: 480px) {
+  .insideDiv { height: 65vh; }
+  .flowerImg { margin-top: -5vh; }
+  .buttonWrapper { width: 110px; height: 55px; }
+  .buttonArea button { width: 110px; height: 55px; font-size: 18px; }
+  .buttonArea { gap: 15px; }
+}
